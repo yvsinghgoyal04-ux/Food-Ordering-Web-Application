@@ -1,0 +1,110 @@
+{
+    "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+    "info": {
+        "id": "713387",
+        "name": "Blue Tokai Coffee Roasters",
+        "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2026/2/24/ce24e550-2c18-45c4-b79b-b7d67f029874_713387.JPG",
+        "locality": "Ground Floor",
+        "areaName": "Janakpuri",
+        "costForTwo": "₹600 for two",
+        "cuisines": [
+            "Cafe",
+            "Coffee",
+            "Beverages"
+        ],
+        "avgRating": 4.5,
+        "parentId": "2682",
+        "avgRatingString": "4.5",
+        "totalRatingsString": "1.0K+",
+        "sla": {
+            "deliveryTime": 30,
+            "lastMileTravel": 4.6,
+            "serviceability": "SERVICEABLE",
+            "slaString": "25-30 mins",
+            "lastMileTravelString": "4.6 km",
+            "iconType": "ICON_TYPE_EMPTY"
+        },
+        "availability": {
+            "nextCloseTime": "2026-06-02 23:00:00",
+            "opened": true
+        },
+        "badges": {
+            "imageBadges": [
+                {
+                    "imageId": "Health%20Hub/RX%20BADGE/BADGE2.png",
+                    "description": "EatRight"
+                },
+                {
+                    "imageId": "newg.png",
+                    "description": "Gourmet"
+                }
+            ]
+        },
+        "isOpen": true,
+        "type": "F",
+        "badgesV2": {
+            "entityBadges": {
+                "imageBased": {
+                    "badgeObject": [
+                        {
+                            "attributes": {
+                                "description": "EatRight",
+                                "imageId": "Health%20Hub/RX%20BADGE/BADGE2.png",
+                                "theme": ""
+                            }
+                        },
+                        {
+                            "attributes": {
+                                "description": "Gourmet",
+                                "imageId": "newg.png",
+                                "theme": ""
+                            }
+                        }
+                    ]
+                },
+                "textBased": {},
+                "textExtendedBadges": {}
+            }
+        },
+        "aggregatedDiscountInfoV3": {
+            "header": "₹125 OFF",
+            "subHeader": "ABOVE ₹699",
+            "discountTag": "FLAT DEAL"
+        },
+        "orderabilityCommunication": {
+            "title": {},
+            "subTitle": {},
+            "message": {},
+            "customIcon": {}
+        },
+        "differentiatedUi": {
+            "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+            "differentiatedUiMediaDetails": {
+                "mediaType": "ADS_MEDIA_ENUM_IMAGE",
+                "lottie": {},
+                "video": {}
+            }
+        },
+        "reviewsSummary": {},
+        "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+        "restaurantOfferPresentationInfo": {},
+        "externalRatings": {
+            "aggregatedRating": {
+                "rating": "4.2",
+                "ratingCount": "344"
+            },
+            "source": "GOOGLE",
+            "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+        },
+        "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY"
+    },
+    "analytics": {
+        "context": "seo-data-9b7a507f-acea-4cc3-9d17-17225b8ae0eb"
+    },
+    "cta": {
+        "link": "https://www.swiggy.com/city/delhi/blue-tokai-coffee-roasters-ground-floor-janakpuri-rest713387",
+        "text": "RESTAURANT_MENU",
+        "type": "WEBLINK"
+    },
+    "widgetId": "collectionV5RestaurantListWidget_SimRestoRelevance_food_seo"
+}

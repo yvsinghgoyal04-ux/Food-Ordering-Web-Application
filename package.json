@@ -1,0 +1,45 @@
+{
+  "name": "react-learning",
+  "version": "1.0.0",
+  "description": "this is my learning react",
+  "keywords": [
+    "Yash",
+    "Virat",
+    "Rohit",
+    "Jasprit"
+  ],
+  "license": "ISC",
+  "author": "Yash",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "jest",
+    "watch-test": "jest --watchAll"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.5",
+    "@babel/preset-react": "^7.28.5",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "babel-jest": "^30.4.1",
+    "jest": "^30.4.2",
+    "jest-environment-jsdom": "^30.4.1",
+    "parcel": "^2.16.3"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.11.2",
+    "@tailwindcss/postcss": "^4.2.2",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "node-fetch": "^3.3.2",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^6.22.3",
+    "tailwindcss": "^4.2.2"
+  },
+  "browserslist": [
+    "last 2 versions"
+  ]
+}
